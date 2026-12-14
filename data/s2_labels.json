@@ -1885,8 +1885,8 @@
   "mutator": "ObjectLiteral",
   "line": 79,
   "family": "gate",
-  "review": "equivalent",
-  "reason": "non-Normal branch returns {} instead of {boleh: false}; boleh is then undefined, which the gate treats as not eligible",
+  "review": "not_observable",
+  "reason": "non-Normal response emptied to {}: reason and category echo are lost and boleh is undefined, which the gate treats as not eligible; the five outputs are unchanged",
   "equivalent": true,
   "stryker_status_B0": "Survived",
   "kills_structured_set": 0

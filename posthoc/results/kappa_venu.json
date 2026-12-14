@@ -1,0 +1,613 @@
+{
+ "family": {
+  "n": 178,
+  "missing": [],
+  "raw_agreement": 0.4943820224719101,
+  "cohen_kappa": 0.3548646907216496,
+  "labels": [
+   "mapping",
+   "threshold",
+   "scaling",
+   "flag",
+   "gate",
+   "other"
+  ],
+  "confusion": [
+   [
+    43,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    19,
+    24,
+    0,
+    0,
+    3,
+    2
+   ],
+   [
+    1,
+    0,
+    3,
+    0,
+    0,
+    2
+   ],
+   [
+    5,
+    8,
+    0,
+    0,
+    12,
+    0
+   ],
+   [
+    6,
+    0,
+    0,
+    5,
+    15,
+    6
+   ],
+   [
+    1,
+    4,
+    0,
+    4,
+    12,
+    3
+   ]
+  ],
+  "disagreements": [
+   {
+    "id": "46",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "48",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "50",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "52",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "54",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "57",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "59",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "61",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "63",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "65",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "68",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "70",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "72",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "74",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "76",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "77",
+    "first": "threshold",
+    "second": "other"
+   },
+   {
+    "id": "78",
+    "first": "threshold",
+    "second": "gate"
+   },
+   {
+    "id": "82",
+    "first": "threshold",
+    "second": "gate"
+   },
+   {
+    "id": "83",
+    "first": "threshold",
+    "second": "gate"
+   },
+   {
+    "id": "86",
+    "first": "threshold",
+    "second": "other"
+   },
+   {
+    "id": "87",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "88",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "89",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "90",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "91",
+    "first": "other",
+    "second": "flag"
+   },
+   {
+    "id": "92",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "93",
+    "first": "other",
+    "second": "flag"
+   },
+   {
+    "id": "95",
+    "first": "other",
+    "second": "flag"
+   },
+   {
+    "id": "97",
+    "first": "scaling",
+    "second": "mapping"
+   },
+   {
+    "id": "99",
+    "first": "scaling",
+    "second": "other"
+   },
+   {
+    "id": "100",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "101",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "102",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "103",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "104",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "105",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "106",
+    "first": "other",
+    "second": "threshold"
+   },
+   {
+    "id": "107",
+    "first": "other",
+    "second": "threshold"
+   },
+   {
+    "id": "108",
+    "first": "other",
+    "second": "gate"
+   },
+   {
+    "id": "109",
+    "first": "other",
+    "second": "threshold"
+   },
+   {
+    "id": "110",
+    "first": "other",
+    "second": "threshold"
+   },
+   {
+    "id": "111",
+    "first": "scaling",
+    "second": "other"
+   },
+   {
+    "id": "115",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "116",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "117",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "118",
+    "first": "threshold",
+    "second": "mapping"
+   },
+   {
+    "id": "119",
+    "first": "flag",
+    "second": "mapping"
+   },
+   {
+    "id": "120",
+    "first": "flag",
+    "second": "mapping"
+   },
+   {
+    "id": "121",
+    "first": "flag",
+    "second": "mapping"
+   },
+   {
+    "id": "122",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "123",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "124",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "125",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "126",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "127",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "128",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "129",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "130",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "131",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "132",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "133",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "134",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "135",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "136",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "137",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "138",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "139",
+    "first": "flag",
+    "second": "gate"
+   },
+   {
+    "id": "140",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "141",
+    "first": "flag",
+    "second": "threshold"
+   },
+   {
+    "id": "142",
+    "first": "flag",
+    "second": "mapping"
+   },
+   {
+    "id": "143",
+    "first": "flag",
+    "second": "mapping"
+   },
+   {
+    "id": "145",
+    "first": "other",
+    "second": "flag"
+   },
+   {
+    "id": "146",
+    "first": "gate",
+    "second": "other"
+   },
+   {
+    "id": "147",
+    "first": "gate",
+    "second": "flag"
+   },
+   {
+    "id": "150",
+    "first": "gate",
+    "second": "other"
+   },
+   {
+    "id": "151",
+    "first": "gate",
+    "second": "flag"
+   },
+   {
+    "id": "152",
+    "first": "gate",
+    "second": "mapping"
+   },
+   {
+    "id": "153",
+    "first": "gate",
+    "second": "other"
+   },
+   {
+    "id": "161",
+    "first": "gate",
+    "second": "mapping"
+   },
+   {
+    "id": "164",
+    "first": "gate",
+    "second": "mapping"
+   },
+   {
+    "id": "167",
+    "first": "gate",
+    "second": "mapping"
+   },
+   {
+    "id": "168",
+    "first": "gate",
+    "second": "flag"
+   },
+   {
+    "id": "171",
+    "first": "gate",
+    "second": "other"
+   },
+   {
+    "id": "172",
+    "first": "gate",
+    "second": "other"
+   },
+   {
+    "id": "173",
+    "first": "gate",
+    "second": "flag"
+   },
+   {
+    "id": "174",
+    "first": "gate",
+    "second": "mapping"
+   },
+   {
+    "id": "175",
+    "first": "gate",
+    "second": "mapping"
+   },
+   {
+    "id": "176",
+    "first": "gate",
+    "second": "other"
+   },
+   {
+    "id": "177",
+    "first": "gate",
+    "second": "flag"
+   },
+   {
+    "id": "178",
+    "first": "other",
+    "second": "mapping"
+   }
+  ]
+ },
+ "survivor_review": {
+  "n": 22,
+  "missing": [],
+  "raw_agreement": 0.4090909090909091,
+  "cohen_kappa": 0.1306990881458967,
+  "labels": [
+   "equivalent",
+   "not_observable",
+   "killable"
+  ],
+  "confusion": [
+   [
+    6,
+    2,
+    7
+   ],
+   [
+    2,
+    3,
+    2
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "disagreements": [
+   {
+    "id": "79",
+    "first": "equivalent",
+    "second": "not_observable"
+   },
+   {
+    "id": "86",
+    "first": "equivalent",
+    "second": "killable"
+   },
+   {
+    "id": "96",
+    "first": "equivalent",
+    "second": "not_observable"
+   },
+   {
+    "id": "101",
+    "first": "equivalent",
+    "second": "killable"
+   },
+   {
+    "id": "102",
+    "first": "equivalent",
+    "second": "killable"
+   },
+   {
+    "id": "103",
+    "first": "equivalent",
+    "second": "killable"
+   },
+   {
+    "id": "104",
+    "first": "equivalent",
+    "second": "killable"
+   },
+   {
+    "id": "105",
+    "first": "equivalent",
+    "second": "killable"
+   },
+   {
+    "id": "108",
+    "first": "equivalent",
+    "second": "killable"
+   },
+   {
+    "id": "149",
+    "first": "not_observable",
+    "second": "equivalent"
+   },
+   {
+    "id": "151",
+    "first": "not_observable",
+    "second": "equivalent"
+   },
+   {
+    "id": "172",
+    "first": "not_observable",
+    "second": "killable"
+   },
+   {
+    "id": "175",
+    "first": "not_observable",
+    "second": "killable"
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "n": 178,
+ "majority_by_mutator": 148,
+ "majority_share": 0.8314606741573034,
+ "loo": 144,
+ "loo_share": 0.8089887640449438,
+ "table": {
+  "ArrayDeclaration": {
+   "mapping": 2,
+   "threshold": 3
+  },
+  "ObjectLiteral": {
+   "mapping": 25,
+   "threshold": 16,
+   "other": 5
+  },
+  "StringLiteral": {
+   "mapping": 48,
+   "other": 1
+  },
+  "BlockStatement": {
+   "other": 4,
+   "gate": 1
+  },
+  "ConditionalExpression": {
+   "gate": 30
+  },
+  "EqualityOperator": {
+   "threshold": 16,
+   "flag": 1,
+   "gate": 3
+  },
+  "UpdateOperator": {
+   "threshold": 1
+  },
+  "ArithmeticOperator": {
+   "other": 2
+  },
+  "LogicalOperator": {
+   "gate": 8
+  },
+  "BooleanLiteral": {
+   "flag": 8
+  },
+  "AssignmentOperator": {
+   "other": 1,
+   "scaling": 3
+  }
+ }
+}

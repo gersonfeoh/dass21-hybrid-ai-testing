@@ -43,6 +43,18 @@ and no valid test killed a mutant missed by B0. B5 does not differ from B3 (A2) 
 no killed mutants on this subject. `results_llm/colab_original/` holds the Colab output before the offline S2
 re-measurement; the S1 metrics are identical.
 
+## Release v1.1.0 (post hoc analyses)
+
+Release v1.1.0 adds `posthoc/` (seeding baselines, equal-budget hill-climbing baselines LS-R/LS-RZ/LS-LZ, MS@k and
+NAPFD prioritisation metrics, inter-rater agreement and label sensitivity analyses, out-of-domain check of the S2
+survivors) and `data/s2_second_rater_labels.xlsx` (independent second rating of the S2 labels). Venu Srinivasan K.
+(VIT) replaces Vineth A. as fifth author and second rater. The results of v1.0.0 are unchanged; see `posthoc/README.md`.
+
+Label correction in v1.1.0: the survivor review of S2 mutant 172 is changed from `equivalent` to `not_observable`
+(`label_s2.py`, `data/s2_labels.json`). Like mutants 174 and 175, it changes only response fields outside the five
+oracle outputs. The set of non-equivalent mutants (156) and every MS value are unchanged; the survivor-review kappa
+in `posthoc/results/` becomes 0.13 (0.12 with the original label).
+
 ## Repository layout
 
 | Path | Content |
@@ -57,6 +69,7 @@ re-measurement; the S1 metrics are identical.
 | `llm_rag/` | Hybrid BM25 + dense retrieval, prompt, JSON schema, deterministic validator, LLM experiment, post hoc lenient validator (`sensitivity.py`), per-mutant detail (`extra_llm.py`) |
 | `results_llm/` | LLM-RAG log (prompts, responses, tokens, latency), validated tests, Table 11 metrics, 90 GA runs, evaluation, statistics, Colab environment |
 | `colab/DASS21_LLM_RAG_Colab.ipynb` | Google Colab notebook that installs Ollama and runs the LLM-RAG experiment |
+| `posthoc/` | Post hoc analyses of release v1.1.0 (scripts, 90 hill-climbing runs, results) |
 | `data/`, `runs/`, `pilot/` | Mutant manifests, Z3 results, run logs, measurements, statistics, diagnosis results |
 | `tests/mock_ollama.py` | Test double of the Ollama API used only to check the code paths |
 

@@ -1,0 +1,108 @@
+{
+ "family": {
+  "n": 178,
+  "agree": 0.4943820224719101,
+  "kappa": 0.3548646907216496,
+  "ci": [
+   0.2707697868241656,
+   0.4381866839183976
+  ],
+  "per_first_label": {
+   "mapping": {
+    "n": 43,
+    "agree": 43
+   },
+   "threshold": {
+    "n": 48,
+    "agree": 24
+   },
+   "scaling": {
+    "n": 6,
+    "agree": 3
+   },
+   "flag": {
+    "n": 25,
+    "agree": 0
+   },
+   "gate": {
+    "n": 32,
+    "agree": 15
+   },
+   "other": {
+    "n": 24,
+    "agree": 3
+   }
+  },
+  "second_counts": {
+   "mapping": 75,
+   "threshold": 36,
+   "scaling": 3,
+   "flag": 9,
+   "gate": 42,
+   "other": 13
+  }
+ },
+ "survivor": {
+  "n": 22,
+  "agree": 0.4090909090909091,
+  "kappa": 0.1306990881458967,
+  "ci": [
+   -0.0935672514619883,
+   0.3714783001808311
+  ],
+  "second_counts": {
+   "equivalent": 8,
+   "not_observable": 5,
+   "killable": 9
+  },
+  "first_counts": {
+   "equivalent": 15,
+   "not_observable": 7,
+   "killable": 0
+  }
+ },
+ "survivor_binary_excluded_vs_killable": {
+  "agree": 0.5909090909090909
+ },
+ "ms_sensitivity": {
+  "den_first": 156,
+  "den_second": 165,
+  "killable_by_second": [
+   "86",
+   "101",
+   "102",
+   "103",
+   "104",
+   "105",
+   "108",
+   "172",
+   "175"
+  ]
+ },
+ "ms_S2_under_second_rater": {
+  "A1'": {
+   "n": 30,
+   "median": 0.9393939393939394
+  },
+  "A3'": {
+   "n": 30,
+   "median": 0.9242424242424243
+  },
+  "B1": {
+   "n": 30,
+   "median": 0.8545454545454545
+  },
+  "B2": {
+   "n": 30,
+   "median": 0.9393939393939394
+  },
+  "B3": {
+   "n": 30,
+   "median": 0.9393939393939394
+  },
+  "B0": {
+   "n": 1,
+   "median": 0.9393939393939394
+  }
+ }
+}

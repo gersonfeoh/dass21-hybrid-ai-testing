@@ -28,11 +28,11 @@ REVIEW = {
     105: ('equivalent', 'v < 0 replaced by false; false for valid answers'),
     106: ('equivalent', 'v <= 0 resets 0 to 0'),
     108: ('equivalent', 'v > 3 replaced by false; false for valid answers'),
-    172: ('equivalent', 'non-Normal branch returns {} instead of {boleh: false}; boleh is then undefined, which the gate treats as not eligible'),
     149: ('not_observable', 'empty-history check removed; affects only students who never screened (stateful rule)'),
     150: ('not_observable', 'empty-history response emptied; stateful rule'),
     151: ('not_observable', 'students with no screening become eligible (boleh: true); stateful rule, safety relevant'),
     152: ('not_observable', 'reason string of the empty-history response; stateful rule'),
+    172: ('not_observable', 'non-Normal response emptied to {}: reason and category echo are lost and boleh is undefined, which the gate treats as not eligible; the five outputs are unchanged'),
     174: ('not_observable', 'reason string of the non-Normal response is not part of the five outputs'),
     175: ('not_observable', 'category echo of the non-Normal response is not part of the five outputs'),
 }
