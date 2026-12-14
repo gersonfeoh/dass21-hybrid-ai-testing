@@ -1,7 +1,7 @@
 {
  "title": "dass21-hybrid-ai-testing: experiment code, data and logs of a hybrid AI-driven testing and verification framework (Z3, NSGA-II, RF/XGBoost, LLM-RAG) for a DASS-21 screening and triage engine",
  "upload_type": "software",
- "version": "1.0.0",
+ "version": "1.1.0",
  "access_right": "open",
  "license": "MIT",
  "language": "eng",
@@ -28,9 +28,9 @@
    "orcid": "0000-0002-9171-8784"
   },
   {
-   "name": "A., Vineth",
+   "name": "K., Venu Srinivasan",
    "affiliation": "Vellore Institute of Technology",
-   "orcid": "0009-0009-2977-3123"
+   "orcid": "0009-0002-7251-3457"
   }
  ],
  "keywords": [
