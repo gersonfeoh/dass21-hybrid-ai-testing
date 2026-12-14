@@ -18,10 +18,10 @@ authors:
     given-names: Muthunagai
     affiliation: Vellore Institute of Technology
     orcid: "https://orcid.org/0000-0002-9171-8784"
-  - family-names: A.
-    given-names: Vineth
+  - family-names: K.
+    given-names: Venu Srinivasan
     affiliation: Vellore Institute of Technology
-    orcid: "https://orcid.org/0009-0009-2977-3123"
+    orcid: "https://orcid.org/0009-0002-7251-3457"
 license: MIT
 repository-code: "https://github.com/gersonfeoh/dass21-hybrid-ai-testing"
 doi: "10.5281/zenodo.24385583"
@@ -31,5 +31,5 @@ keywords:
   - SMT verification
   - search-based software testing
   - LLM-RAG
-version: "1.0.0"
-date-released: "2026-11-20"
+version: "1.1.0"
+date-released: "2026-12-12"
