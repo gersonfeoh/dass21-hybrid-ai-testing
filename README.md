@@ -55,6 +55,25 @@ Label correction in v1.1.0: the survivor review of S2 mutant 172 is changed from
 oracle outputs. The set of non-equivalent mutants (156) and every MS value are unchanged; the survivor-review kappa
 in `posthoc/results/` becomes 0.13 (0.12 with the original label).
 
+## Release v1.2.0 (obligation analysis and pre-registered replication)
+
+Release v1.2.0 accompanies the revised article "What SMT Adds to Search-Based Testing of a Safety-Critical Triage
+Engine: Refutation-Derived Test Obligations for DASS-21 Screening". It adds:
+
+- `posthoc/obligation_coverage/`: per-obligation coverage (O1-O12) of the 240 archived final suites
+  (`posthoc_obligation_coverage.py` and its CSV outputs; Table 3 of the article).
+- `preregistration/replication_v1/`: the pre-registered replication. The protocol, the seven JSON specifications and
+  `triage_obligations.py` were frozen on 2026-12-20 04:50 UTC (`FROZEN_SHA256.txt`) and committed publicly with the
+  generic harness and analysis script in GitHub commit 7c64572 (2026-12-21 02:52 UTC); `ADDENDUM_2026-12-21.md`
+  discloses what was run before that commit. `results/` holds every replication run (6 subjects x 7 configurations x
+  30 seeds, the dass21 fidelity check, the H6 budget runs of the archived `ga.py` with 10^5 evaluations), the mutant
+  pools and obligations per subject, the cliot code-mutant outputs, and the hypothesis decisions
+  (`hypotheses.json` from the frozen `code/analysis.py`, `hypotheses_h6_h7.json` from `hypotheses_h6_h7.py`).
+  Outcome: H1, H2, H3, H6 supported; H4 and H5 not supported; H7 holds (descriptive, outcome known before the
+  public timestamp).
+
+Nothing in v1.1.0 is changed.
+
 ## Repository layout
 
 | Path | Content |

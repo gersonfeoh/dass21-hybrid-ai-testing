@@ -1,0 +1,215 @@
+{
+ "name": "PHQ-9 benchmark triage rules (published cut-points; constructed gate and flag)",
+ "z3_version": "5.5.0",
+ "properties": [
+  {
+   "id": "L_P",
+   "name": "score of P in [0, 27] and a multiple of 1",
+   "result": "proved",
+   "counterexample": null,
+   "ms": 1.92
+  },
+  {
+   "id": "C_P",
+   "name": "categories of P complete and disjoint (5 categories)",
+   "result": "proved",
+   "counterexample": null,
+   "ms": 11.34
+  },
+  {
+   "id": "M_P",
+   "name": "category of P monotone in item-wise order",
+   "result": "proved",
+   "counterexample": null,
+   "ms": 2.67
+  },
+  {
+   "id": "P7",
+   "name": "gate safety: G implies not F",
+   "result": "refuted",
+   "ms": 3.4,
+   "counterexample": [
+    [
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "obligation": "G: all conditions true",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ms": 2.38
+  },
+  {
+   "obligation": "G: only {\"cat\": \"P\", \"le\": 1} false",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    3,
+    1,
+    3,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "ms": 2.5
+  },
+  {
+   "obligation": "F: all conditions false",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ms": 2.49
+  },
+  {
+   "obligation": "F: only {\"cat\": \"P\", \"ge\": 3} true",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    3,
+    0,
+    3,
+    3,
+    0,
+    3,
+    3,
+    0
+   ],
+   "ms": 2.44
+  },
+  {
+   "obligation": "F: only {\"ge\": 1, \"item\": 9} true",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "ms": 2.37
+  },
+  {
+   "obligation": "P7 counterexample class: G and F only {\"cat\": \"P\", \"ge\": 3} true",
+   "kind": "refutation",
+   "invariant": "P7",
+   "satisfiable": false,
+   "witness": null,
+   "ms": 2.23
+  },
+  {
+   "obligation": "P7 counterexample class: G and F only {\"ge\": 1, \"item\": 9} true",
+   "kind": "refutation",
+   "invariant": "P7",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "ms": 2.16
+  }
+ ],
+ "distinct_witnesses": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   3,
+   0,
+   3,
+   3,
+   0,
+   3,
+   3,
+   0
+  ],
+  [
+   0,
+   3,
+   1,
+   3,
+   0,
+   0,
+   0,
+   3,
+   0
+  ]
+ ],
+ "violating_regions": [
+  {
+   "invariant": "P7",
+   "premise_patterns": 30962,
+   "violating_patterns": 16696,
+   "share_of_premise": 0.5392416510561333,
+   "p_uniform_random_vector": 0.063690185546875,
+   "p_uniform_premise": 0.11811065673828125
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "upload_type": "software",
  "title": "dass21-hybrid-ai-testing: experiment code, data and logs of a hybrid AI-driven testing and verification framework for a DASS-21 screening and triage engine",
- "version": "1.1.0",
+ "version": "1.2.0",
  "license": "MIT",
  "access_right": "open",
  "creators": [
@@ -31,22 +31,23 @@
    "orcid": "0009-0002-7251-3457"
   }
  ],
- "description": "Experiment code, data and logs for the article 'SMT-Guided, Lattice-Aware Search-Based Testing of a DASS-21 Screening and Triage Engine, with an Oracle-Subordinate LLM-RAG Baseline'. Version 1.1.0 adds the post hoc analyses requested in internal review (seeding baselines, equal-budget hill-climbing baselines, MS@k and NAPFD prioritisation metrics, second-rater labels of the S2 mutants with inter-rater agreement and label sensitivity analyses, out-of-domain check of the S2 survivors) and updates the author list (Venu Srinivasan K. replaces Vineth A.). The results of v1.0.0 are unchanged.",
+ "description": "Experiment code, data and logs for the article 'What SMT Adds to Search-Based Testing of a Safety-Critical Triage Engine: Refutation-Derived Test Obligations for DASS-21 Screening' (earlier version: 'SMT-Guided, Lattice-Aware Search-Based Testing of a DASS-21 Screening and Triage Engine, with an Oracle-Subordinate LLM-RAG Baseline'). Version 1.2.0 adds the per-obligation coverage analysis of the 240 archived suites (posthoc/obligation_coverage) and the pre-registered replication (preregistration/replication_v1): a generic tool that derives MC/DC and refutation obligations from a JSON triage specification and counts the hazardous region exactly, the frozen protocol (GitHub commit 7c64572, 2026-12-21), and all runs on six PHQ-9, EPDS and PHQ-9+GAD-7 rule sets, a fidelity check on DASS-21, a fivefold-budget check, and the third-party subject cliot::epds_score. The contents of v1.1.0 are unchanged.",
  "keywords": [
   "DASS-21",
   "mutation testing",
   "SMT verification",
   "search-based software testing",
-  "LLM-RAG"
+  "test obligations",
+  "pre-registration"
  ],
  "related_identifiers": [
   {
-   "identifier": "https://github.com/gersonfeoh/dass21-hybrid-ai-testing/tree/v1.1.0",
+   "identifier": "https://github.com/gersonfeoh/dass21-hybrid-ai-testing/tree/7c64572a4ebaba7b29abf93888a3659dfbe3f027/preregistration/replication_v1",
    "relation": "isSupplementTo",
    "scheme": "url"
   },
   {
-   "identifier": "10.5281/zenodo.24385584",
+   "identifier": "10.5281/zenodo.25015802",
    "relation": "isNewVersionOf",
    "scheme": "doi"
   },

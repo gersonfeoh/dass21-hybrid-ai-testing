@@ -1,0 +1,226 @@
+{
+ "name": "EPDS benchmark triage rules (published cut-points; constructed gate and flag)",
+ "z3_version": "5.5.0",
+ "properties": [
+  {
+   "id": "L_E",
+   "name": "score of E in [0, 30] and a multiple of 1",
+   "result": "proved",
+   "counterexample": null,
+   "ms": 1.84
+  },
+  {
+   "id": "C_E",
+   "name": "categories of E complete and disjoint (3 categories)",
+   "result": "proved",
+   "counterexample": null,
+   "ms": 6.66
+  },
+  {
+   "id": "M_E",
+   "name": "category of E monotone in item-wise order",
+   "result": "proved",
+   "counterexample": null,
+   "ms": 3.02
+  },
+  {
+   "id": "P7",
+   "name": "gate safety: G implies not F",
+   "result": "refuted",
+   "ms": 2.12,
+   "counterexample": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "obligation": "G: all conditions true",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ms": 2.1
+  },
+  {
+   "obligation": "G: only {\"cat\": \"E\", \"eq\": 0} false",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    3,
+    0,
+    3,
+    0
+   ],
+   "ms": 2.19
+  },
+  {
+   "obligation": "F: all conditions false",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ms": 2.16
+  },
+  {
+   "obligation": "F: only {\"cat\": \"E\", \"ge\": 2} true",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    3,
+    1,
+    0,
+    3,
+    3,
+    3,
+    0,
+    0
+   ],
+   "ms": 2.16
+  },
+  {
+   "obligation": "F: only {\"ge\": 1, \"item\": 10} true",
+   "kind": "coverage",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "ms": 2.05
+  },
+  {
+   "obligation": "P7 counterexample class: G and F only {\"cat\": \"E\", \"ge\": 2} true",
+   "kind": "refutation",
+   "invariant": "P7",
+   "satisfiable": false,
+   "witness": null,
+   "ms": 1.23
+  },
+  {
+   "obligation": "P7 counterexample class: G and F only {\"ge\": 1, \"item\": 10} true",
+   "kind": "refutation",
+   "invariant": "P7",
+   "satisfiable": true,
+   "witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "ms": 2.14
+  }
+ ],
+ "distinct_witnesses": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   3,
+   1,
+   0,
+   3,
+   3,
+   3,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   3,
+   0,
+   0,
+   3,
+   0,
+   3,
+   0
+  ]
+ ],
+ "violating_regions": [
+  {
+   "invariant": "P7",
+   "premise_patterns": 62843,
+   "violating_patterns": 31881,
+   "share_of_premise": 0.5073118724440272,
+   "p_uniform_random_vector": 0.030404090881347656,
+   "p_uniform_premise": 0.05993175506591797
+  }
+ ]
+}

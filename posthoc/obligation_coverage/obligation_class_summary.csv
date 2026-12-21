@@ -1,0 +1,9 @@
+config,runs,all9_mcdc,refutation_cases,all3_refutation
+A1',30,30,9,0
+A3',30,27,24,0
+B1,30,0,0,0
+B2,30,30,7,0
+B3,30,30,90,30
+LS-LZ,30,30,90,30
+LS-R,30,10,1,0
+LS-RZ,30,30,30,0

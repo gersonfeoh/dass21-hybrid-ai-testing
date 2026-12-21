@@ -1,0 +1,42 @@
+{
+ "H6": {
+  "n_runs": 30,
+  "budget": 100000,
+  "seeds_all_three_refutation": 0,
+  "per_obligation": [
+   0,
+   1,
+   2
+  ],
+  "seeds_all_coverage": 30,
+  "refutation_cases": 4,
+  "median_seconds": 98.495,
+  "supported": true
+ },
+ "H7": {
+  "violating_combinations": 24,
+  "contradictory": 24,
+  "witnesses": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "example": [
+   "1",
+   "Depression not likely",
+   "IMMEDIATE ATTENTION REQUIRED: Patient reported thoughts of self-harm. Continue routine postnatal care.",
+   "TRUE"
+  ],
+  "holds": true,
+  "note": "outcome known before the public timestamp (ADDENDUM_2026-12-21.md); not confirmatory"
+ }
+}
