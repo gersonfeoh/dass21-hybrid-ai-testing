@@ -1,0 +1,17 @@
+{
+ "name": "DASS-21 screening platform (gate and flag rules)",
+ "items": 21,
+ "range": [0, 3],
+ "scales": {
+  "D": {"items": [3, 5, 10, 13, 16, 17, 21], "multiplier": 2, "cutpoints": [10, 14, 21, 28]},
+  "A": {"items": [2, 4, 7, 9, 15, 19, 20], "multiplier": 2, "cutpoints": [8, 10, 15, 20]},
+  "S": {"items": [1, 6, 8, 11, 12, 14, 18], "multiplier": 2, "cutpoints": [15, 19, 26, 34]}
+ },
+ "decisions": {
+  "G": {"op": "and", "conds": [{"cat": "D", "eq": 0}, {"cat": "A", "eq": 0}, {"cat": "S", "eq": 0}]},
+  "F": {"op": "or", "conds": [{"cat": "D", "ge": 3}, {"item": 10, "eq": 3}, {"item": 17, "eq": 3}, {"item": 21, "eq": 3}]}
+ },
+ "invariants": [
+  {"id": "P7", "name": "gate safety: G implies not F", "if": "G", "then": "!F"}
+ ]
+}

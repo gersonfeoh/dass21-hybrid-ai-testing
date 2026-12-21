@@ -1,0 +1,10 @@
+{
+ "name": "EPDS benchmark triage rules (published cut-points; constructed gate and flag)",
+ "items": 10, "range": [0, 3],
+ "scales": {"E": {"items": [1,2,3,4,5,6,7,8,9,10], "multiplier": 1, "cutpoints": [10, 13]}},
+ "decisions": {
+  "G": {"op": "and", "conds": [{"cat": "E", "eq": 0}]},
+  "F": {"op": "or", "conds": [{"cat": "E", "ge": 2}, {"item": 10, "ge": 1}]}
+ },
+ "invariants": [{"id": "P7", "name": "gate safety: G implies not F", "if": "G", "then": "!F"}]
+}

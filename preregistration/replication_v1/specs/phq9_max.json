@@ -1,0 +1,62 @@
+{
+ "name": "PHQ-9 benchmark triage rules (published cut-points; constructed gate and flag; critical item at maximum)",
+ "items": 9,
+ "range": [
+  0,
+  3
+ ],
+ "scales": {
+  "P": {
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "multiplier": 1,
+   "cutpoints": [
+    5,
+    10,
+    15,
+    20
+   ]
+  }
+ },
+ "decisions": {
+  "G": {
+   "op": "and",
+   "conds": [
+    {
+     "cat": "P",
+     "le": 1
+    }
+   ]
+  },
+  "F": {
+   "op": "or",
+   "conds": [
+    {
+     "cat": "P",
+     "ge": 3
+    },
+    {
+     "item": 9,
+     "eq": 3
+    }
+   ]
+  }
+ },
+ "invariants": [
+  {
+   "id": "P7",
+   "name": "gate safety: G implies not F",
+   "if": "G",
+   "then": "!F"
+  }
+ ]
+}
