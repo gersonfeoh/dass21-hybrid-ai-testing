@@ -1,0 +1,101 @@
+total,item9,summary,item9_text,vectors
+0,0,No depressive disorder,Not at all (0),1
+1,0,No depressive disorder,Not at all (0),8
+2,0,No depressive disorder,Not at all (0),36
+3,0,No depressive disorder,Not at all (0),120
+4,0,No depressive disorder,Not at all (0),322
+5,0,Mild Depression,Not at all (0),728
+6,0,Mild Depression,Not at all (0),1428
+7,0,Mild Depression,Not at all (0),2472
+8,0,Mild Depression,Not at all (0),3823
+9,0,Mild Depression,Not at all (0),5328
+10,0,Moderate Depression,Not at all (0),6728
+11,0,Moderate Depression,Not at all (0),7728
+12,0,Moderate Depression,Not at all (0),8092
+13,0,Moderate Depression,Not at all (0),7728
+14,0,Moderate Depression,Not at all (0),6728
+15,0,Moderately Severe Depression,Not at all (0),5328
+16,0,Moderately Severe Depression,Not at all (0),3823
+17,0,Moderately Severe Depression,Not at all (0),2472
+18,0,Moderately Severe Depression,Not at all (0),1428
+19,0,Moderately Severe Depression,Not at all (0),728
+20,0,Severe Depression,Not at all (0),322
+21,0,Severe Depression,Not at all (0),120
+22,0,Severe Depression,Not at all (0),36
+23,0,Severe Depression,Not at all (0),8
+24,0,Severe Depression,Not at all (0),1
+1,1,No depressive disorder,Several days (1),1
+2,1,No depressive disorder,Several days (1),8
+3,1,No depressive disorder,Several days (1),36
+4,1,No depressive disorder,Several days (1),120
+5,1,Mild Depression,Several days (1),322
+6,1,Mild Depression,Several days (1),728
+7,1,Mild Depression,Several days (1),1428
+8,1,Mild Depression,Several days (1),2472
+9,1,Mild Depression,Several days (1),3823
+10,1,Moderate Depression,Several days (1),5328
+11,1,Moderate Depression,Several days (1),6728
+12,1,Moderate Depression,Several days (1),7728
+13,1,Moderate Depression,Several days (1),8092
+14,1,Moderate Depression,Several days (1),7728
+15,1,Moderately Severe Depression,Several days (1),6728
+16,1,Moderately Severe Depression,Several days (1),5328
+17,1,Moderately Severe Depression,Several days (1),3823
+18,1,Moderately Severe Depression,Several days (1),2472
+19,1,Moderately Severe Depression,Several days (1),1428
+20,1,Severe Depression,Several days (1),728
+21,1,Severe Depression,Several days (1),322
+22,1,Severe Depression,Several days (1),120
+23,1,Severe Depression,Several days (1),36
+24,1,Severe Depression,Several days (1),8
+25,1,Severe Depression,Several days (1),1
+2,2,No depressive disorder,More than half of days (2),1
+3,2,No depressive disorder,More than half of days (2),8
+4,2,No depressive disorder,More than half of days (2),36
+5,2,Mild Depression,More than half of days (2),120
+6,2,Mild Depression,More than half of days (2),322
+7,2,Mild Depression,More than half of days (2),728
+8,2,Mild Depression,More than half of days (2),1428
+9,2,Mild Depression,More than half of days (2),2472
+10,2,Moderate Depression,More than half of days (2),3823
+11,2,Moderate Depression,More than half of days (2),5328
+12,2,Moderate Depression,More than half of days (2),6728
+13,2,Moderate Depression,More than half of days (2),7728
+14,2,Moderate Depression,More than half of days (2),8092
+15,2,Moderately Severe Depression,More than half of days (2),7728
+16,2,Moderately Severe Depression,More than half of days (2),6728
+17,2,Moderately Severe Depression,More than half of days (2),5328
+18,2,Moderately Severe Depression,More than half of days (2),3823
+19,2,Moderately Severe Depression,More than half of days (2),2472
+20,2,Severe Depression,More than half of days (2),1428
+21,2,Severe Depression,More than half of days (2),728
+22,2,Severe Depression,More than half of days (2),322
+23,2,Severe Depression,More than half of days (2),120
+24,2,Severe Depression,More than half of days (2),36
+25,2,Severe Depression,More than half of days (2),8
+26,2,Severe Depression,More than half of days (2),1
+3,3,No depressive disorder,Nearly every day (3),1
+4,3,No depressive disorder,Nearly every day (3),8
+5,3,Mild Depression,Nearly every day (3),36
+6,3,Mild Depression,Nearly every day (3),120
+7,3,Mild Depression,Nearly every day (3),322
+8,3,Mild Depression,Nearly every day (3),728
+9,3,Mild Depression,Nearly every day (3),1428
+10,3,Moderate Depression,Nearly every day (3),2472
+11,3,Moderate Depression,Nearly every day (3),3823
+12,3,Moderate Depression,Nearly every day (3),5328
+13,3,Moderate Depression,Nearly every day (3),6728
+14,3,Moderate Depression,Nearly every day (3),7728
+15,3,Moderately Severe Depression,Nearly every day (3),8092
+16,3,Moderately Severe Depression,Nearly every day (3),7728
+17,3,Moderately Severe Depression,Nearly every day (3),6728
+18,3,Moderately Severe Depression,Nearly every day (3),5328
+19,3,Moderately Severe Depression,Nearly every day (3),3823
+20,3,Severe Depression,Nearly every day (3),2472
+21,3,Severe Depression,Nearly every day (3),1428
+22,3,Severe Depression,Nearly every day (3),728
+23,3,Severe Depression,Nearly every day (3),322
+24,3,Severe Depression,Nearly every day (3),120
+25,3,Severe Depression,Nearly every day (3),36
+26,3,Severe Depression,Nearly every day (3),8
+27,3,Severe Depression,Nearly every day (3),1

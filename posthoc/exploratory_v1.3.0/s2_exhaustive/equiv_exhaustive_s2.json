@@ -1,0 +1,950 @@
+[
+ {
+  "id": "0",
+  "component": null
+ },
+ {
+  "id": "1",
+  "component": null
+ },
+ {
+  "id": "2",
+  "component": null
+ },
+ {
+  "id": "3",
+  "component": null
+ },
+ {
+  "id": "4",
+  "component": null
+ },
+ {
+  "id": "5",
+  "component": null
+ },
+ {
+  "id": "6",
+  "component": null
+ },
+ {
+  "id": "7",
+  "component": null
+ },
+ {
+  "id": "8",
+  "component": null
+ },
+ {
+  "id": "9",
+  "component": null
+ },
+ {
+  "id": "10",
+  "component": null
+ },
+ {
+  "id": "11",
+  "component": null
+ },
+ {
+  "id": "12",
+  "component": null
+ },
+ {
+  "id": "13",
+  "component": null
+ },
+ {
+  "id": "14",
+  "component": null
+ },
+ {
+  "id": "15",
+  "component": null
+ },
+ {
+  "id": "16",
+  "component": null
+ },
+ {
+  "id": "17",
+  "component": null
+ },
+ {
+  "id": "18",
+  "component": null
+ },
+ {
+  "id": "19",
+  "component": null
+ },
+ {
+  "id": "20",
+  "component": null
+ },
+ {
+  "id": "21",
+  "component": null
+ },
+ {
+  "id": "22",
+  "component": null
+ },
+ {
+  "id": "23",
+  "component": null
+ },
+ {
+  "id": "24",
+  "component": null
+ },
+ {
+  "id": "25",
+  "component": null
+ },
+ {
+  "id": "26",
+  "component": null
+ },
+ {
+  "id": "27",
+  "component": null
+ },
+ {
+  "id": "28",
+  "component": null
+ },
+ {
+  "id": "29",
+  "component": null
+ },
+ {
+  "id": "30",
+  "component": null
+ },
+ {
+  "id": "31",
+  "component": null
+ },
+ {
+  "id": "32",
+  "component": null
+ },
+ {
+  "id": "33",
+  "component": null
+ },
+ {
+  "id": "34",
+  "component": null
+ },
+ {
+  "id": "35",
+  "component": null
+ },
+ {
+  "id": "36",
+  "component": null
+ },
+ {
+  "id": "37",
+  "component": null
+ },
+ {
+  "id": "38",
+  "component": null
+ },
+ {
+  "id": "39",
+  "component": null
+ },
+ {
+  "id": "40",
+  "component": null
+ },
+ {
+  "id": "41",
+  "component": null
+ },
+ {
+  "id": "42",
+  "component": null
+ },
+ {
+  "id": "43",
+  "component": null
+ },
+ {
+  "id": "44",
+  "component": null
+ },
+ {
+  "id": "45",
+  "component": null
+ },
+ {
+  "id": "46",
+  "component": null
+ },
+ {
+  "id": "47",
+  "component": null
+ },
+ {
+  "id": "48",
+  "component": null
+ },
+ {
+  "id": "49",
+  "component": null
+ },
+ {
+  "id": "50",
+  "component": null
+ },
+ {
+  "id": "51",
+  "component": null
+ },
+ {
+  "id": "52",
+  "component": null
+ },
+ {
+  "id": "53",
+  "component": null
+ },
+ {
+  "id": "54",
+  "component": null
+ },
+ {
+  "id": "55",
+  "component": null
+ },
+ {
+  "id": "56",
+  "component": null
+ },
+ {
+  "id": "57",
+  "component": null
+ },
+ {
+  "id": "58",
+  "component": null
+ },
+ {
+  "id": "59",
+  "component": null
+ },
+ {
+  "id": "60",
+  "component": null
+ },
+ {
+  "id": "61",
+  "component": null
+ },
+ {
+  "id": "62",
+  "component": null
+ },
+ {
+  "id": "63",
+  "component": null
+ },
+ {
+  "id": "64",
+  "component": null
+ },
+ {
+  "id": "65",
+  "component": null
+ },
+ {
+  "id": "66",
+  "component": null
+ },
+ {
+  "id": "67",
+  "component": null
+ },
+ {
+  "id": "68",
+  "component": null
+ },
+ {
+  "id": "69",
+  "component": null
+ },
+ {
+  "id": "70",
+  "component": null
+ },
+ {
+  "id": "71",
+  "component": null
+ },
+ {
+  "id": "72",
+  "component": null
+ },
+ {
+  "id": "73",
+  "component": null
+ },
+ {
+  "id": "74",
+  "component": null
+ },
+ {
+  "id": "75",
+  "component": null
+ },
+ {
+  "id": "76",
+  "component": null
+ },
+ {
+  "id": "77",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "78",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "79",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": true
+ },
+ {
+  "id": "80",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "81",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "82",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "83",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "84",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "85",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": false
+ },
+ {
+  "id": "86",
+  "component": "category",
+  "points": 66,
+  "same_five_outputs": true
+ },
+ {
+  "id": "87",
+  "component": null
+ },
+ {
+  "id": "88",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": false
+ },
+ {
+  "id": "89",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": true
+ },
+ {
+  "id": "90",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": true
+ },
+ {
+  "id": "91",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": false
+ },
+ {
+  "id": "92",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": true
+ },
+ {
+  "id": "93",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": false
+ },
+ {
+  "id": "94",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": true
+ },
+ {
+  "id": "95",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": true
+ },
+ {
+  "id": "96",
+  "component": "guard",
+  "points": 1,
+  "same_five_outputs": true
+ },
+ {
+  "id": "97",
+  "component": null
+ },
+ {
+  "id": "99",
+  "component": null
+ },
+ {
+  "id": "100",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": false
+ },
+ {
+  "id": "101",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": true
+ },
+ {
+  "id": "102",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": true
+ },
+ {
+  "id": "103",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": true
+ },
+ {
+  "id": "104",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": true
+ },
+ {
+  "id": "105",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": true
+ },
+ {
+  "id": "106",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": true
+ },
+ {
+  "id": "107",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": false
+ },
+ {
+  "id": "108",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": true
+ },
+ {
+  "id": "109",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": false
+ },
+ {
+  "id": "110",
+  "component": "sanitiser",
+  "points": 84,
+  "same_five_outputs": false
+ },
+ {
+  "id": "111",
+  "component": null
+ },
+ {
+  "id": "112",
+  "component": null
+ },
+ {
+  "id": "113",
+  "component": null
+ },
+ {
+  "id": "114",
+  "component": null
+ },
+ {
+  "id": "115",
+  "component": null
+ },
+ {
+  "id": "116",
+  "component": null
+ },
+ {
+  "id": "117",
+  "component": null
+ },
+ {
+  "id": "118",
+  "component": null
+ },
+ {
+  "id": "119",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "120",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "121",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "122",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "123",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "124",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "125",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "126",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "127",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "128",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "129",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "130",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "131",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "132",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "133",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "134",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "135",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "136",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "137",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "138",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "139",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "140",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "141",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "142",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "143",
+  "component": "flag",
+  "points": 320,
+  "same_five_outputs": false
+ },
+ {
+  "id": "144",
+  "component": null
+ },
+ {
+  "id": "145",
+  "component": null
+ },
+ {
+  "id": "146",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": false
+ },
+ {
+  "id": "147",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": false
+ },
+ {
+  "id": "148",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "149",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": true,
+  "same_full_response": true,
+  "same_on_empty_history": false
+ },
+ {
+  "id": "150",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": true,
+  "same_full_response": true,
+  "same_on_empty_history": false
+ },
+ {
+  "id": "151",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": true,
+  "same_full_response": true,
+  "same_on_empty_history": false
+ },
+ {
+  "id": "152",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": true,
+  "same_full_response": true,
+  "same_on_empty_history": false
+ },
+ {
+  "id": "153",
+  "component": "eligibility",
+  "same_five_outputs": false,
+  "note": "TypeError: Cannot read properties of undefined (reading 'kat"
+ },
+ {
+  "id": "154",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "155",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "156",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "157",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "158",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "159",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "160",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "161",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "162",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "163",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "164",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "165",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "166",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "167",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "168",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "169",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "170",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "171",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "172",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": true,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "173",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "174",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": true,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "175",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": true,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "176",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "177",
+  "component": "eligibility",
+  "points": 125,
+  "same_five_outputs": false,
+  "same_full_response": false,
+  "same_on_empty_history": true
+ },
+ {
+  "id": "178",
+  "component": null
+ }
+]

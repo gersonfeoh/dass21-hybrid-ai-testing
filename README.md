@@ -74,6 +74,14 @@ Engine: Refutation-Derived Test Obligations for DASS-21 Screening". It adds:
 
 Nothing in v1.1.0 is changed.
 
+## Release v1.3.0 (exploratory additions)
+
+`posthoc/exploratory_v1.3.0/` adds the exact permutation test for H1, a scalability measurement of the obligation
+derivation (up to 640 items), PHQ-9 rules read from public code (OpenEMR 8.0.0, psytools 0.6.4), and the per-mutant
+result of an exhaustive equivalence check of the S2 mutants. All 22 S2 survivors return the same five outputs on the
+whole valid domain, so the exclusion of these mutants no longer rests on manual labels. See the README in that folder.
+These additions are not pre-registered. Nothing in v1.2.0 is changed.
+
 ## Repository layout
 
 | Path | Content |

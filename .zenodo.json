@@ -1,7 +1,7 @@
 {
  "upload_type": "software",
  "title": "dass21-hybrid-ai-testing: experiment code, data and logs of a hybrid AI-driven testing and verification framework for a DASS-21 screening and triage engine",
- "version": "1.2.0",
+ "version": "1.3.0",
  "license": "MIT",
  "access_right": "open",
  "creators": [
@@ -31,7 +31,7 @@
    "orcid": "0009-0002-7251-3457"
   }
  ],
- "description": "Experiment code, data and logs for the article 'What SMT Adds to Search-Based Testing of a Safety-Critical Triage Engine: Refutation-Derived Test Obligations for DASS-21 Screening' (earlier version: 'SMT-Guided, Lattice-Aware Search-Based Testing of a DASS-21 Screening and Triage Engine, with an Oracle-Subordinate LLM-RAG Baseline'). Version 1.2.0 adds the per-obligation coverage analysis of the 240 archived suites (posthoc/obligation_coverage) and the pre-registered replication (preregistration/replication_v1): a generic tool that derives MC/DC and refutation obligations from a JSON triage specification and counts the hazardous region exactly, the frozen protocol (GitHub commit 7c64572, 2026-12-21), and all runs on six PHQ-9, EPDS and PHQ-9+GAD-7 rule sets, a fidelity check on DASS-21, a fivefold-budget check, and the third-party subject cliot::epds_score. The contents of v1.1.0 are unchanged.",
+ "description": "Experiment code, data and logs for the article 'What SMT Adds to Search-Based Testing of a Safety-Critical Triage Engine: Refutation-Derived Test Obligations for DASS-21 Screening' (earlier version: 'SMT-Guided, Lattice-Aware Search-Based Testing of a DASS-21 Screening and Triage Engine, with an Oracle-Subordinate LLM-RAG Baseline'). Version 1.2.0 adds the per-obligation coverage analysis of the 240 archived suites (posthoc/obligation_coverage) and the pre-registered replication (preregistration/replication_v1): a generic tool that derives MC/DC and refutation obligations from a JSON triage specification and counts the hazardous region exactly, the frozen protocol (GitHub commit 7c64572, 2026-12-21), and all runs on six PHQ-9, EPDS and PHQ-9+GAD-7 rule sets, a fidelity check on DASS-21, a fivefold-budget check, and the third-party subject cliot::epds_score. The contents of v1.1.0 are unchanged. Version 1.3.0 adds exploratory analyses (posthoc/exploratory_v1.3.0): an exact permutation test for H1, a scalability measurement of the obligation derivation, PHQ-9 rules from public code (OpenEMR 8.0.0 and psytools 0.6.4), and the per-mutant result of an exhaustive equivalence check of the S2 mutants. The contents of v1.2.0 are unchanged.",
  "keywords": [
   "DASS-21",
   "mutation testing",
@@ -47,7 +47,7 @@
    "scheme": "url"
   },
   {
-   "identifier": "10.5281/zenodo.25015802",
+   "identifier": "10.5281/zenodo.25470998",
    "relation": "isNewVersionOf",
    "scheme": "doi"
   },
